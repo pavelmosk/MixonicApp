@@ -1,0 +1,57 @@
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.ru.md">Русский</a>
+</p>
+
+[![Mixonic — Virtual DJ for Windows. Watch the 30-second demo.](./assets/mixonic-en.jpg)](https://mixonic.app/media/mixonicdemo.mp4)
+
+<p align="center">
+  <a href="https://mixonic.app/downloads/Mixonic-Windows-x64.zip"><img src="./assets/download-en.png" width="192" alt="Download Mixonic for Windows (ZIP)"></a>&nbsp;
+  <a href="https://mixonic.app/media/mixonicdemo.mp4"><img src="./assets/demo-en.png" width="127" alt="Watch the 30-second demo"></a>
+</p>
+
+<p align="center">
+  Windows 10/11 x64 · Beta · ZIP 11.5 MB · <a href="https://mixonic.app/downloads/SHA256.txt">SHA-256</a>
+</p>
+
+**Mixonic** turns your playlist into a continuous DJ set. **Auto DJ** matches tempos and blends tracks on the beat while a virtual DJ dances to your music.
+
+## Choose your DJ
+
+![Four virtual DJs in Mixonic — Aurora, Noir, Dandy and Jet](./assets/djs.jpg)
+
+Press **VIS** to pick Aurora, Noir, Dandy or Jet. Switch DJs mid-song without interrupting the music. Press **F11** for a full-screen show.
+
+Turn on your camera and wave. Your DJ might wave back. For an abstract light show, try [15 patterns that move to the music](https://mixonic.app/media/lights.mp4).
+
+The camera and microphone are **optional**. You can turn each one on separately. Mixonic processes the video and audio on your PC.
+
+## Mix your first two tracks
+
+<p align="center">
+  <a href="./assets/classic.jpg"><img src="./assets/classic.jpg" width="35%" alt="Mixonic player, equalizer and playlist"></a>
+  <a href="./assets/console.jpg"><img src="./assets/console.jpg" width="62%" alt="The mixing console with two decks, waveforms and a crossfader"></a>
+</p>
+
+**Let Auto DJ mix.** Drag two songs with a steady beat into the [classic player](https://mixonic.app/media/classic.mp4). Turn on **AUTO DJ** and play the first track. Listen for the bass to shift from one track to the other as the first song ends.
+
+**Take the controls.** Click **Пульт** to open the [two-deck console](https://mixonic.app/media/console.mp4). Load the next track on the idle deck. Use **CUE** to preview it in your headphones, press **SYNC** to line up the beats, then move the crossfader toward the second deck.
+
+[Watch the 30-second demo](https://mixonic.app/media/mixonicdemo.mp4) to hear three tracks and two Auto DJ transitions.
+
+## Install on Windows
+
+You’ll need Windows 10 or 11 (64-bit), an internet connection and 3 GB of free disk space. Bring your own music files.
+
+> **The beta installer is unsigned.** Windows may show a security warning. If the checksum doesn’t match, do not run the installer.
+
+1. [Download the ZIP](https://mixonic.app/downloads/Mixonic-Windows-x64.zip) and compare its SHA-256 checksum with the [published value](https://mixonic.app/downloads/SHA256.txt).
+2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 720 MB of additional files.
+3. Open **Mixonic** from the Start menu and drag your music into the playlist.
+
+## Feedback
+
+This repository is for guides, bug reports and feature requests. Mixonic is closed source.
+
+To report a problem, open an issue with your Windows version, the steps you took and what happened. For a rough transition, include the track lengths and the time you heard it. Please leave out audio files and personal information.
+
+[Mixonic website](https://mixonic.app/) · [Русская версия](./README.ru.md)
