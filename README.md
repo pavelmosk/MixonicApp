@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  Windows 10/11 x64 · Beta · ZIP 11.5 MB · <a href="https://mixonic.app/downloads/SHA256.txt">SHA-256</a>
+  Windows 10/11 x64 · Beta · ZIP 11.6 MB · <a href="https://mixonic.app/downloads/SHA256.txt">SHA-256</a>
 </p>
 
 **Mixonic** turns your playlist into a continuous DJ set. **Auto DJ** matches tempos and blends tracks on the beat while a virtual DJ dances to your music.
@@ -45,7 +45,7 @@ You’ll need Windows 10 or 11 (64-bit), an internet connection and 3 GB of free
 > **The beta installer is unsigned.** Windows may show a security warning. If the checksum doesn’t match, do not run the installer.
 
 1. [Download the ZIP](https://mixonic.app/downloads/Mixonic-Windows-x64.zip) and compare its SHA-256 checksum with the [published value](https://mixonic.app/downloads/SHA256.txt).
-2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 720 MB of additional files.
+2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 743 MB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
 3. Open **Mixonic** from the Start menu and drag your music into the playlist.
 
 ## Feedback
