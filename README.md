@@ -44,13 +44,19 @@ The camera and microphone are **optional**. You can turn each one on separately.
 
 ## Install on Windows
 
-You’ll need Windows 10 or 11 (64-bit), an internet connection and 3 GB of free disk space. Bring your own music files.
+You’ll need Windows 10 or 11 (64-bit), an internet connection and 4 GB of free disk space. Bring your own music files.
 
 > **The beta installer is unsigned.** Windows may show a security warning. If the checksum doesn’t match, do not run the installer.
 
 1. [Download the ZIP](https://mixonic.app/downloads/Mixonic-Windows-x64.zip) and compare its SHA-256 checksum with the [published value](https://mixonic.app/downloads/SHA256.txt).
-2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 762 MB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
+2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 1.18 GB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
 3. Open **Mixonic** from the Start menu and drag your music into the playlist.
+
+### What’s new in Windows build 5
+
+Each of the five DJs gets three quieter scenes at the mixer, one headphone cue and one record change. That’s 25 new Full HD clips in VIS.
+
+**Already on build 4?** Mixonic checks for updates after launch and downloads about 420 MB in the background. You can also right-click the Mixonic icon in the system tray and select **Проверить обновления** (Check for updates). Once the update is ready, exit Mixonic from the tray and reopen it.
 
 ## Install on Mac
 
