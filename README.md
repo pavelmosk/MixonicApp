@@ -23,7 +23,7 @@
 
 ![Four virtual DJs in Mixonic — Aurora, Noir, Dandy and Jet](./assets/djs.jpg)
 
-Press **VIS** to pick Aurora, Noir, Dandy, Jet or Mia. Switch DJs mid-song without interrupting the music. Press **F11** for a full-screen show.
+Press **VIS** to pick Aurora, Noir, Dandy, Jet, Mia or Vityok Bitok. Switch DJs mid-song without interrupting the music. Press **F11** for a full-screen show.
 
 Turn on your camera and wave. Your DJ might wave back. For an abstract light show, try [15 patterns that move to the music](https://mixonic.app/media/lights.mp4).
 
@@ -49,20 +49,18 @@ You’ll need Windows 10 or 11 (64-bit), an internet connection and 4 GB of free
 > **The beta installer is unsigned.** Windows may show a security warning. If the checksum doesn’t match, do not run the installer.
 
 1. [Download the ZIP](https://mixonic.app/downloads/Mixonic-Windows-x64.zip) and compare its SHA-256 checksum with the [published value](https://mixonic.app/downloads/SHA256.txt).
-2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 1.22 GB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
+2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 1.31 GB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
 3. Open **Mixonic** from the Start menu and drag your music into the playlist.
 
-[Download the ZIP from GitHub](https://github.com/pavelmosk/MixonicApp/releases/download/windows-6-beta/Mixonic-Windows-x64.zip) · [ZIP checksum](https://github.com/pavelmosk/MixonicApp/releases/download/windows-6-beta/Mixonic-Windows-x64.zip.sha256)
+[Download the ZIP from GitHub](https://github.com/pavelmosk/MixonicApp/releases/download/windows-7-beta/Mixonic-Windows-x64.zip) · [ZIP checksum](https://github.com/pavelmosk/MixonicApp/releases/download/windows-7-beta/Mixonic-Windows-x64.zip.sha256)
 
-### What’s new in Windows build 6
+### What’s new in Windows build 7
 
-The pause button between the previous and next controls in VIS pauses music and video together. Press it again to resume from the same spot.
+**Vityok Bitok** joins the lineup as the sixth DJ with 15 scenes. Pick him in **VIS** or press **B** in the visualization window.
 
-All five DJs follow the beat more closely. Mia has five extra dance clips, shorter glances at the camera and a more varied sequence of shots.
+**Updates** replaces News. It shows your installed version and lists only updates you haven’t downloaded yet.
 
-**Already on build 5?** Mixonic downloads about 37 MB in the background after launch. To check manually, right-click the Mixonic tray icon and select **Проверить обновления** (Check for updates). Once the update is ready, exit Mixonic from the tray and reopen it.
-
-Build 5 added 25 quieter Full HD scenes of the DJs working at the mixer, cueing a track in their headphones and changing a record.
+**Already on build 6?** Mixonic downloads about 90 MB in the background on launch. To check manually, right-click the Mixonic tray icon and select **Проверить обновления** (Check for updates). Once the update is ready, select **Выход** (Exit) from the tray and reopen Mixonic.
 
 ## Install on Mac
 
