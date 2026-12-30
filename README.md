@@ -13,6 +13,10 @@
   Windows 10/11 x64 · Beta · ZIP 11.6 MB · <a href="https://mixonic.app/downloads/SHA256.txt">SHA-256</a>
 </p>
 
+<p align="center">
+  <strong><a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip">Download for Mac</a></strong> · macOS 15+ · Apple Silicon (M1+) · Public beta · 831 MB ZIP · <a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256">SHA-256</a>
+</p>
+
 **Mixonic** turns your playlist into a continuous DJ set. **Auto DJ** matches tempos and blends tracks on the beat while a virtual DJ dances to your music.
 
 ## Choose your DJ
@@ -45,13 +49,24 @@ You’ll need Windows 10 or 11 (64-bit), an internet connection and 3 GB of free
 > **The beta installer is unsigned.** Windows may show a security warning. If the checksum doesn’t match, do not run the installer.
 
 1. [Download the ZIP](https://mixonic.app/downloads/Mixonic-Windows-x64.zip) and compare its SHA-256 checksum with the [published value](https://mixonic.app/downloads/SHA256.txt).
-2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 743 MB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
+2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 762 MB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
 3. Open **Mixonic** from the Start menu and drag your music into the playlist.
+
+## Install on Mac
+
+The [Mixonic 2.1 public beta](https://github.com/pavelmosk/MixonicApp/releases/tag/macos-2.1.0-beta.1) requires macOS 15 or later and Apple Silicon (M1 or later). Intel Macs are unsupported. The app and guide are in Russian. The ZIP includes all four scenes. Bring your own tracks.
+
+1. [Download the ZIP](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip) and [check its SHA-256](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256). If it doesn’t match, do not launch the app.
+2. Extract the archive in Finder and move `Mixonic TEST.app` to Applications.
+3. Read the included `Первый запуск Mixonic.html` guide. The beta has an ad hoc signature and no Apple notarization. macOS may display a warning on first launch.
+4. Open Mixonic and press **⌘O** to choose your tracks. Select **VIS** to turn on a DJ scene.
+
+[Third-party components in the Mac build](./THIRD-PARTY-NOTICES.md)
 
 ## Feedback
 
 This repository is for guides, bug reports and feature requests. Mixonic is closed source.
 
-To report a problem, open an issue with your Windows version, the steps you took and what happened. For a rough transition, include the track lengths and the time you heard it. Please leave out audio files and personal information.
+To report a problem, open an issue with your Windows or macOS version, the steps you took and what happened. For a rough transition, include the track lengths and the time you heard it. Please leave out audio files and personal information.
 
 [Mixonic website](https://mixonic.app/) · [Русская версия](./README.ru.md)

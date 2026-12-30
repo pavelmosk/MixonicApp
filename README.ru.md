@@ -13,6 +13,10 @@
   Windows 10/11 x64 · Бета · ZIP 11,6 МБ · <a href="https://mixonic.app/downloads/SHA256.txt">SHA-256</a>
 </p>
 
+<p align="center">
+  <strong><a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip">Скачать для Mac</a></strong> · macOS 15+ · Apple Silicon (M1+) · Открытая бета · ZIP 831 МБ · <a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256">SHA-256</a>
+</p>
+
 **Mixonic** превращает твой плейлист в непрерывный сет. **Auto DJ** подстраивает темп и плавно сводит треки, а виртуальный диджей на экране танцует под твою музыку.
 
 ## Выбери диджея
@@ -45,13 +49,24 @@
 > **У установщика бета-версии пока нет цифровой подписи.** Windows может показать предупреждение. Если контрольная сумма не совпала, не запускай установщик.
 
 1. [Скачай ZIP](https://mixonic.app/downloads/Mixonic-Windows-x64.zip) и сверь контрольную сумму архива со [значением SHA-256 на сайте](https://mixonic.app/downloads/SHA256.txt).
-2. Распакуй архив и открой `Mixonic-Setup.exe`. Установщик скачает ещё около 743 МБ видеосцен, библиотек, FFmpeg и моделей распознавания. Для каждого файла он проверит контрольную сумму SHA-256.
+2. Распакуй архив и открой `Mixonic-Setup.exe`. Установщик скачает ещё около 762 МБ видеосцен, библиотек, FFmpeg и моделей распознавания. Для каждого файла он проверит контрольную сумму SHA-256.
 3. Запусти **Mixonic** из меню «Пуск» и перетащи музыку в плейлист.
+
+## Установка на Mac
+
+[Открытая бета Mixonic 2.1](https://github.com/pavelmosk/MixonicApp/releases/tag/macos-2.1.0-beta.1) работает на Mac с чипом Apple M1 или новее и macOS 15 или новее. Для Intel эта сборка не подходит. В архиве уже есть четыре сцены. Добавь свою музыку.
+
+1. [Скачай ZIP](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip) и сверь [SHA-256](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256). Если сумма не совпала, не запускай приложение.
+2. Распакуй архив в Finder и перенеси `Mixonic TEST.app` в «Программы».
+3. Открой `Первый запуск Mixonic.html` из архива. У беты локальная подпись ad hoc без нотариализации Apple. При первом запуске macOS может показать предупреждение.
+4. Запусти плеер и нажми **⌘O**, чтобы выбрать треки. Нажми **VIS**, чтобы включить сцену с диджеем.
+
+[Сторонние компоненты версии для Mac](./THIRD-PARTY-NOTICES.md)
 
 ## Обратная связь
 
 Здесь можно найти инструкции, сообщить об ошибке или предложить новую функцию. Исходный код Mixonic закрыт.
 
-Если что-то пошло не так, открой тему в разделе Issues. Укажи версию Windows, свои действия и результат. Если переход прозвучал неровно, добавь длительность обоих треков и время перехода. Музыку и личные данные прикладывать не нужно.
+Если что-то пошло не так, открой тему в разделе Issues. Укажи версию Windows или macOS, свои действия и результат. Если переход прозвучал неровно, добавь длительность обоих треков и время перехода. Музыку и личные данные прикладывать не нужно.
 
 [Сайт Mixonic](https://mixonic.app/) · [English version](./README.md)
