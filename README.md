@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip">Download for Mac</a></strong> · macOS 15+ · Apple Silicon (M1+) · Public beta · 831 MB ZIP · <a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256">SHA-256</a>
+  <strong><a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip">Download for Mac</a></strong> · macOS 15+ · Apple Silicon (M1+) · Public beta · 389 KB ZIP · <a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip.sha256">SHA-256</a>
 </p>
 
 **Mixonic** turns your playlist into a continuous DJ set. **Auto DJ** matches tempos and blends tracks on the beat while a virtual DJ dances to your music.
@@ -54,12 +54,13 @@ You’ll need Windows 10 or 11 (64-bit), an internet connection and 3 GB of free
 
 ## Install on Mac
 
-The [Mixonic 2.1 public beta](https://github.com/pavelmosk/MixonicApp/releases/tag/macos-2.1.0-beta.1) requires macOS 15 or later and Apple Silicon (M1 or later). Intel Macs are unsupported. The app and guide are in Russian. The ZIP includes all four scenes. Bring your own tracks.
+[Mixonic 2.1 public beta 2](https://github.com/pavelmosk/MixonicApp/releases/tag/macos-2.1.0-beta.2) requires Apple Silicon (M1 or later), macOS 15 or later, internet access and 3 GB of free space. Intel Macs are unsupported. The installer, player and guide are in Russian.
 
-1. [Download the ZIP](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip) and [check its SHA-256](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256). If it doesn’t match, do not launch the app.
-2. Extract the archive in Finder and move `Mixonic TEST.app` to Applications.
-3. Read the included `Первый запуск Mixonic.html` guide. The beta has an ad hoc signature and no Apple notarization. macOS may display a warning on first launch.
-4. Open Mixonic and press **⌘O** to choose your tracks. Select **VIS** to turn on a DJ scene.
+1. [Download the installer](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip) and [check the ZIP’s SHA-256](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip.sha256). If it doesn’t match, do not launch the installer.
+2. Extract the ZIP in Finder, open `Mixonic Setup.app` and click **Установить** (Install). The installer downloads about 831 MB from GitHub, verifies the files and installs the player with four scenes at `~/Applications/Mixonic.app`.
+3. Click **Открыть Mixonic** (Open Mixonic). You can find the player in Spotlight later. Press **⌘O** to add your music and **VIS** to choose a DJ.
+
+Both apps use ad hoc signatures without Apple notarization. macOS may display a warning on first launch. The ZIP includes the guide `Первый запуск Mixonic.html`.
 
 [Third-party components in the Mac build](./THIRD-PARTY-NOTICES.md)
 

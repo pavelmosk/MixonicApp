@@ -1,8 +1,8 @@
 # Mixonic 2.1 for Mac · Third-party components
 
-Внутри `Mixonic TEST.app` в папке `Contents/Resources` есть файл `components.json` со списком пакетов, ссылками и контрольными суммами. Лицензии сторонних компонентов сохраняют силу.
+Внутри `Mixonic.app` в папке `Contents/Resources` есть файл `components.json` со списком пакетов, ссылками и контрольными суммами. Лицензии сторонних компонентов сохраняют силу.
 
-In Finder, choose **Show Package Contents** on `Mixonic TEST.app`. Open `Contents/Resources/components.json` for the upstream package names, download URLs and SHA-256 digests used for this build. The runtime and Python packages also include license files under `python` and `packages`. Third-party software retains its own copyrights and licensing terms.
+In Finder, choose **Show Package Contents** on `Mixonic.app`. Open `Contents/Resources/components.json` for the upstream package names, download URLs and SHA-256 digests used for this build. The runtime and Python packages also include license files under `python` and `packages`. Third-party software retains its own copyrights and licensing terms.
 
 | Component | Upstream source and licensing information |
 | --- | --- |

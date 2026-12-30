@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip">Скачать для Mac</a></strong> · macOS 15+ · Apple Silicon (M1+) · Открытая бета · ZIP 831 МБ · <a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256">SHA-256</a>
+  <strong><a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip">Скачать для Mac</a></strong> · macOS 15+ · Apple Silicon (M1+) · Открытая бета · ZIP 389 КБ · <a href="https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip.sha256">SHA-256</a>
 </p>
 
 **Mixonic** превращает твой плейлист в непрерывный сет. **Auto DJ** подстраивает темп и плавно сводит треки, а виртуальный диджей на экране танцует под твою музыку.
@@ -54,12 +54,13 @@
 
 ## Установка на Mac
 
-[Открытая бета Mixonic 2.1](https://github.com/pavelmosk/MixonicApp/releases/tag/macos-2.1.0-beta.1) работает на Mac с чипом Apple M1 или новее и macOS 15 или новее. Для Intel эта сборка не подходит. В архиве уже есть четыре сцены. Добавь свою музыку.
+[Mixonic 2.1, открытая бета 2](https://github.com/pavelmosk/MixonicApp/releases/tag/macos-2.1.0-beta.2) работает на Mac с чипом Apple M1 или новее и macOS 15 или новее. Для Intel эта сборка не подходит. Понадобятся интернет и 3 ГБ свободного места.
 
-1. [Скачай ZIP](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip) и сверь [SHA-256](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.1/Mixonic-TEST-macOS-arm64-signed.zip.sha256). Если сумма не совпала, не запускай приложение.
-2. Распакуй архив в Finder и перенеси `Mixonic TEST.app` в «Программы».
-3. Открой `Первый запуск Mixonic.html` из архива. У беты локальная подпись ad hoc без нотариализации Apple. При первом запуске macOS может показать предупреждение.
-4. Запусти плеер и нажми **⌘O**, чтобы выбрать треки. Нажми **VIS**, чтобы включить сцену с диджеем.
+1. [Скачай установщик](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip) и сверь [SHA-256 архива](https://github.com/pavelmosk/MixonicApp/releases/download/macos-2.1.0-beta.2/Mixonic-Setup-macOS-arm64.zip.sha256). Если сумма не совпала, не запускай установщик.
+2. Распакуй ZIP в Finder. Открой `Mixonic Setup.app` и нажми **«Установить»**. Установщик скачает ещё около 831 МБ с GitHub, проверит файлы и установит плеер с четырьмя сценами в `~/Applications/Mixonic.app`.
+3. Нажми **«Открыть Mixonic»**. В следующий раз найди плеер через Spotlight. Нажми **⌘O**, чтобы выбрать свои треки, и **VIS**, чтобы включить сцену с диджеем.
+
+Установщик и плеер подписаны локально без нотариализации Apple. При первом запуске macOS может показать предупреждение. В архиве есть инструкция `Первый запуск Mixonic.html`.
 
 [Сторонние компоненты версии для Mac](./THIRD-PARTY-NOTICES.md)
 
