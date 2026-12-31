@@ -49,18 +49,16 @@ You’ll need Windows 10 or 11 (64-bit), an internet connection and 4 GB of free
 > **The beta installer is unsigned.** Windows may show a security warning. If the checksum doesn’t match, do not run the installer.
 
 1. [Download the ZIP](https://mixonic.app/downloads/Mixonic-Windows-x64.zip) and compare its SHA-256 checksum with the [published value](https://mixonic.app/downloads/SHA256.txt).
-2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 1.31 GB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
+2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 1.37 GB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
 3. Open **Mixonic** from the Start menu and drag your music into the playlist.
 
-[Download the ZIP from GitHub](https://github.com/pavelmosk/MixonicApp/releases/download/windows-8-beta/Mixonic-Windows-x64.zip) · [ZIP checksum](https://github.com/pavelmosk/MixonicApp/releases/download/windows-8-beta/Mixonic-Windows-x64.zip.sha256)
+[Download the ZIP from GitHub](https://github.com/pavelmosk/MixonicApp/releases/download/windows-9-beta/Mixonic-Windows-x64.zip) · [ZIP checksum](https://github.com/pavelmosk/MixonicApp/releases/download/windows-9-beta/Mixonic-Windows-x64.zip.sha256)
 
-### What’s new in Windows build 8
+### What’s new in Windows build 9
 
-The **Визуализация** (Visualization) button with a spectrum icon replaces VIS next to **Пульт** (Console). Click it or press **F2** to choose a DJ or the light show. You can also click the spectrum below the timer or open Visualization from the Mixonic tray menu.
+Vityok Bitok has ten new videos. On quieter tracks he cycles through nine subtle movements, with fewer smiles and glances over his glasses. Press **F2**, then **B**, to bring him on stage.
 
-Pick **Vityok Bitok** by clicking his card or pressing **B** in the visualization window. Press **F11** for full screen and **Esc** to return to the window.
-
-**Already on build 7?** Mixonic downloads about 147 KB in the background on launch. To check manually, right-click the Mixonic tray icon and select **Проверить обновления** (Check for updates). Once the update is ready, select **Выход** (Exit) from the tray and reopen Mixonic.
+**Already on build 8?** Mixonic downloads about 61 MB in the background on launch. To check manually, right-click the Mixonic tray icon and select **Проверить обновления** (Check for updates). Once the update is ready, select **Выход** (Exit) from the tray and reopen Mixonic.
 
 ## Install on Mac
 
