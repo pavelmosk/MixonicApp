@@ -1,0 +1,81 @@
+name: Apple Silicon release check
+on:
+  push:
+    branches: [ci/macos-8]
+    paths: ['ci/build.sha256']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.repository == 'pavelmosk/MixonicApp' && github.actor == 'pavelmosk'
+    runs-on: macos-15
+    timeout-minutes: 30
+    env:
+      DRAFT: '505609587'
+      JOB: ${{ github.run_id }}-${{ github.run_attempt }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Confirm arm64 and request sealed input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          test "$(uname -m)" = arm64
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/$DRAFT" --jq .draft)" = true
+          gh api "repos/$GITHUB_REPOSITORY/contents/ci/build.sha256?ref=$GITHUB_SHA" --jq .content | base64 -D > digest
+          grep -Eq '^[0-9a-f]{64}$' digest
+          umask 077
+          openssl req -x509 -newkey rsa:3072 -nodes -subj '/CN=MixonicApp-build' -days 1 -keyout ci.key -out public.pem 2>/dev/null
+          shasum -a 256 public.pem
+          gh api --method POST -H 'Content-Type: application/octet-stream' --input public.pem "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$DRAFT/assets?name=public-$JOB.pem" --silent
+      - name: Receive and verify package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          for i in {1..100}; do
+            id=$(gh api "repos/$GITHUB_REPOSITORY/releases/$DRAFT" --jq ".assets[] | select(.name == \"input-$JOB.cms\" and .state == \"uploaded\" and .uploader.login == \"pavelmosk\") | .id")
+            if [[ -n "$id" ]]; then break; fi
+            sleep 7
+          done
+          test -n "$id"
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$id" > job.cms
+          openssl smime -decrypt -binary -inform DER -in job.cms -inkey ci.key -recip public.pem -out job.zip
+          rm ci.key
+          echo "$(cat digest)  job.zip" | shasum -a 256 -c -
+          mkdir input
+          unzip -q job.zip -d input
+      - name: Run isolated installer, upgrade and playback checks
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd input
+          bash -euo pipefail build.sh > ../job.log 2>&1
+      - name: Save sealed diagnostics
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          if test -f job.log; then
+            openssl smime -encrypt -binary -aes256 -in job.log -outform DER -out log.cms input/diagnostic.pem
+            gh api --method POST -H 'Content-Type: application/octet-stream' --input log.cms "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$DRAFT/assets?name=log-$JOB.cms" --silent
+          fi
+      - name: Save verified binaries to draft only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/$DRAFT" --jq .draft)" = true
+          cd input/results
+          shasum -a 256 -c *.sha256
+          for file in setup-mac.png classic-mac.png gallery-mac.png Mixonic-{Setup,Components}-macOS-arm64.zip{,.sha256}; do
+            test -f "$file" && test ! -L "$file"
+            gh api --method POST -H 'Content-Type: application/octet-stream' --input "$file" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$DRAFT/assets?name=$file" --silent
+          done
