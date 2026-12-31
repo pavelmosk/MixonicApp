@@ -23,7 +23,7 @@
 
 ![Four virtual DJs in Mixonic — Aurora, Noir, Dandy and Jet](./assets/djs.jpg)
 
-Press **VIS** to pick Aurora, Noir, Dandy, Jet, Mia or Vityok Bitok. Switch DJs mid-song without interrupting the music. Press **F11** for a full-screen show.
+Press **F2** in the Windows player to pick Aurora, Noir, Dandy, Jet, Mia or Vityok Bitok. Switch DJs mid-song without interrupting the music. Press **F11** for a full-screen show.
 
 Turn on your camera and wave. Your DJ might wave back. For an abstract light show, try [15 patterns that move to the music](https://mixonic.app/media/lights.mp4).
 
@@ -52,15 +52,15 @@ You’ll need Windows 10 or 11 (64-bit), an internet connection and 4 GB of free
 2. Extract the archive and run `Mixonic-Setup.exe`. The installer downloads about 1.31 GB of video scenes, libraries, FFmpeg and recognition models. It checks each file against its SHA-256 checksum.
 3. Open **Mixonic** from the Start menu and drag your music into the playlist.
 
-[Download the ZIP from GitHub](https://github.com/pavelmosk/MixonicApp/releases/download/windows-7-beta/Mixonic-Windows-x64.zip) · [ZIP checksum](https://github.com/pavelmosk/MixonicApp/releases/download/windows-7-beta/Mixonic-Windows-x64.zip.sha256)
+[Download the ZIP from GitHub](https://github.com/pavelmosk/MixonicApp/releases/download/windows-8-beta/Mixonic-Windows-x64.zip) · [ZIP checksum](https://github.com/pavelmosk/MixonicApp/releases/download/windows-8-beta/Mixonic-Windows-x64.zip.sha256)
 
-### What’s new in Windows build 7
+### What’s new in Windows build 8
 
-**Vityok Bitok** joins the lineup as the sixth DJ with 15 scenes. Pick him in **VIS** or press **B** in the visualization window.
+The **Визуализация** (Visualization) button with a spectrum icon replaces VIS next to **Пульт** (Console). Click it or press **F2** to choose a DJ or the light show. You can also click the spectrum below the timer or open Visualization from the Mixonic tray menu.
 
-**Updates** replaces News. It shows your installed version and lists only updates you haven’t downloaded yet.
+Pick **Vityok Bitok** by clicking his card or pressing **B** in the visualization window. Press **F11** for full screen and **Esc** to return to the window.
 
-**Already on build 6?** Mixonic downloads about 90 MB in the background on launch. To check manually, right-click the Mixonic tray icon and select **Проверить обновления** (Check for updates). Once the update is ready, select **Выход** (Exit) from the tray and reopen Mixonic.
+**Already on build 7?** Mixonic downloads about 147 KB in the background on launch. To check manually, right-click the Mixonic tray icon and select **Проверить обновления** (Check for updates). Once the update is ready, select **Выход** (Exit) from the tray and reopen Mixonic.
 
 ## Install on Mac
 
